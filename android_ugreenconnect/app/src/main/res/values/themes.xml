@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.UgreenConnect" parent="Theme.AppCompat.DayNight.NoActionBar" />
+
+    <style name="Theme.UgreenConnect.Launcher" parent="Theme.UgreenConnect">
+        <item name="android:windowBackground">@drawable/splash_window_background</item>
+    </style>
+</resources>

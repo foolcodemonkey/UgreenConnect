@@ -1,0 +1,760 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, ...</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, ...</value>
+  </resheader>
+  <data name="App.Title.Main" xml:space="preserve">
+    <value>Mihomo VPN</value>
+  </data>
+  <data name="App.Title.Login" xml:space="preserve">
+    <value>Mihomo VPN Login</value>
+  </data>
+  <data name="MainWindowConnectionNavButton.Content" xml:space="preserve">
+    <value>Network</value>
+  </data>
+  <data name="MainWindowPasswordNavButton.Content" xml:space="preserve">
+    <value>Password</value>
+  </data>
+  <data name="MainWindowContactNavButton.Content" xml:space="preserve">
+    <value>Contact</value>
+  </data>
+  <data name="MainWindowSettingsNavButton.Content" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="MainWindowUserNameTextBlock.Text" xml:space="preserve">
+    <value>User</value>
+  </data>
+  <data name="MainWindow.LogoutDialog.Cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="MainWindow.LogoutDialog.Confirm" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="MainWindow.LogoutDialog.Title" xml:space="preserve">
+    <value>Sign Out</value>
+  </data>
+  <data name="MainWindow.LogoutDialog.Message" xml:space="preserve">
+    <value>Are you sure you want to sign out?</value>
+  </data>
+  <data name="MainWindow.LogoutDialog.ErrorTitle" xml:space="preserve">
+    <value>Sign-out Failed</value>
+  </data>
+  <data name="MainWindow.LogoutDialog.ErrorFallback" xml:space="preserve">
+    <value>Sign-out failed. Please try again.</value>
+  </data>
+  <data name="MainWindow.LogoutDialog.SessionInvalidTitle" xml:space="preserve">
+    <value>Session Expired</value>
+  </data>
+  <data name="MainWindow.LogoutDialog.SessionInvalidMessage" xml:space="preserve">
+    <value>Your session has expired. Please sign in again.</value>
+  </data>
+  <data name="MainWindow.LogoutDialog.CleanupWarning" xml:space="preserve">
+    <value>Signed out, but backend cleanup did not complete successfully: {0}</value>
+  </data>
+  <data name="MainWindow.Service.WaitingHostApi" xml:space="preserve">
+    <value>Waiting for service startup...</value>
+  </data>
+  <data name="MainWindow.Service.SyncingState" xml:space="preserve">
+    <value>Service started. Syncing status...</value>
+  </data>
+  <data name="MainWindow.Service.HostNoStatus" xml:space="preserve">
+    <value>Host returned no status.</value>
+  </data>
+  <data name="MainWindow.Service.HostStartFailed" xml:space="preserve">
+    <value>Service startup failed. Please try again later.</value>
+  </data>
+  <data name="MainWindow.Service.Starting" xml:space="preserve">
+    <value>Starting service...</value>
+  </data>
+  <data name="MainWindow.Service.Initializing" xml:space="preserve">
+    <value>Service initializing: {0}</value>
+  </data>
+  <data name="MainWindow.Service.InitializingWaitMqtt" xml:space="preserve">
+    <value>Service initializing: {0}, waiting for MQTT</value>
+  </data>
+  <data name="MainWindow.Service.Ready" xml:space="preserve">
+    <value>Service ready</value>
+  </data>
+  <data name="MainWindow.Status.SecretSource" xml:space="preserve">
+    <value>Secret source: {0}</value>
+  </data>
+  <data name="MainWindow.Status.HostReachable" xml:space="preserve">
+    <value>Host reachable: {0}</value>
+  </data>
+  <data name="MainWindow.Status.HostUnreachable" xml:space="preserve">
+    <value>Host unavailable</value>
+  </data>
+  <data name="MainWindow.Status.HostReachableFailed" xml:space="preserve">
+    <value>Host connectivity failed: {0}</value>
+  </data>
+  <data name="LoginUsernameLabel.Text" xml:space="preserve">
+    <value>Username</value>
+  </data>
+  <data name="LoginUsernameBox.PlaceholderText" xml:space="preserve">
+    <value>Enter username</value>
+  </data>
+  <data name="LoginPasswordLabel.Text" xml:space="preserve">
+    <value>Password</value>
+  </data>
+  <data name="LoginPasswordBox.PlaceholderText" xml:space="preserve">
+    <value>Enter password</value>
+  </data>
+  <data name="LoginRememberPasswordCheckBox.Content" xml:space="preserve">
+    <value>Remember password</value>
+  </data>
+  <data name="LoginSubmitButton.Content" xml:space="preserve">
+    <value>Sign In</value>
+  </data>
+  <data name="Login.Error.HostNotReady" xml:space="preserve">
+    <value>The service is not ready yet. Please try again later.</value>
+  </data>
+  <data name="Login.Error.EmptyCredentials" xml:space="preserve">
+    <value>Username and password are required.</value>
+  </data>
+  <data name="Login.Success" xml:space="preserve">
+    <value>Sign-in successful</value>
+  </data>
+  <data name="PasswordTitle.Text" xml:space="preserve">
+    <value>Password Management</value>
+  </data>
+  <data name="PasswordOldPasswordBox.PlaceholderText" xml:space="preserve">
+    <value>Enter current password</value>
+  </data>
+  <data name="PasswordNewPasswordBox.PlaceholderText" xml:space="preserve">
+    <value>Enter new password</value>
+  </data>
+  <data name="PasswordConfirmPasswordBox.PlaceholderText" xml:space="preserve">
+    <value>Confirm new password</value>
+  </data>
+  <data name="PasswordSubmitButton.Content" xml:space="preserve">
+    <value>Submit</value>
+  </data>
+  <data name="Password.Error.IncompleteFields" xml:space="preserve">
+    <value>Please complete all password fields.</value>
+  </data>
+  <data name="Password.Error.NewPasswordMismatch" xml:space="preserve">
+    <value>The new passwords do not match.</value>
+  </data>
+  <data name="Password.Success" xml:space="preserve">
+    <value>Password changed successfully. We recommend signing in again.</value>
+  </data>
+  <data name="Password.ChangeSucceededLoginRequired" xml:space="preserve">
+    <value>Password changed. Please sign in again with your new password.</value>
+  </data>
+  <data name="Password.Error.ChangeFailed" xml:space="preserve">
+    <value>Password change failed</value>
+  </data>
+  <data name="ConnectionServerListBackText.Text" xml:space="preserve">
+    <value>Back</value>
+  </data>
+  <data name="ConnectionServerListTitle.Text" xml:space="preserve">
+    <value>Server List</value>
+  </data>
+  <data name="Connection.Error.ActionFailed" xml:space="preserve">
+    <value>Connection action failed</value>
+  </data>
+  <data name="Connection.Action.Connecting" xml:space="preserve">
+    <value>Connecting...</value>
+  </data>
+  <data name="Connection.Action.Disconnecting" xml:space="preserve">
+    <value>Disconnecting...</value>
+  </data>
+  <data name="Connection.Action.Disconnect" xml:space="preserve">
+    <value>Disconnect</value>
+  </data>
+  <data name="Connection.Action.Connect" xml:space="preserve">
+    <value>Connect</value>
+  </data>
+  <data name="Connection.ACCDevice.Empty" xml:space="preserve">
+    <value>--</value>
+  </data>
+  <data name="ContactTitle.Text" xml:space="preserve">
+    <value>Contact Us</value>
+  </data>
+  <data name="ContactPhoneLabel.Text" xml:space="preserve">
+    <value>Phone</value>
+  </data>
+  <data name="ContactEmailLabel.Text" xml:space="preserve">
+    <value>Email</value>
+  </data>
+  <data name="SettingsTitle.Text" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="SettingsNameLabel.Text" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="SettingsLanguageLabel.Text" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <data name="SettingsLanguageSwitch.OnContent" xml:space="preserve">
+    <value>Chinese</value>
+  </data>
+  <data name="SettingsLanguageSwitch.OffContent" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="SettingsVersionLabel.Text" xml:space="preserve">
+    <value>Version</value>
+  </data>
+  <data name="Settings.Version.Loading" xml:space="preserve">
+    <value>Loading</value>
+  </data>
+  <data name="Settings.Version.Failed" xml:space="preserve">
+    <value>Failed</value>
+  </data>
+  <data name="Settings.Version.RegistryFailed" xml:space="preserve">
+    <value>Install version not found: {0}</value>
+  </data>
+  <data name="SettingsAgreementText.Text" xml:space="preserve">
+    <value>User Agreement</value>
+  </data>
+  <data name="SettingsPrivacyText.Text" xml:space="preserve">
+    <value>Privacy Policy</value>
+  </data>
+  <data name="SettingsAboutText.Text" xml:space="preserve">
+    <value>About Us</value>
+  </data>
+  <data name="SettingsHostApiAddressBox.Header" xml:space="preserve">
+    <value>Host API Address</value>
+  </data>
+  <data name="SettingsHostSecretBox.Header" xml:space="preserve">
+    <value>host-api-secret</value>
+  </data>
+  <data name="Settings.Error.SecretEmpty" xml:space="preserve">
+    <value>Secret cannot be empty.</value>
+  </data>
+  <data name="Settings.Status.SecretSaved" xml:space="preserve">
+    <value>Secret saved successfully.</value>
+  </data>
+  <data name="Settings.Status.SecretReset" xml:space="preserve">
+    <value>Local secret has been reset.</value>
+  </data>
+  <data name="Settings.Status.RestartRequested" xml:space="preserve">
+    <value>Restart requested.</value>
+  </data>
+  <data name="Settings.Status.MainWindowMissing" xml:space="preserve">
+    <value>Main window is unavailable.</value>
+  </data>
+  <data name="Settings.Status.LogoutResult.Success" xml:space="preserve">
+    <value>Signed out</value>
+  </data>
+  <data name="Settings.Status.LogoutResult.Failed" xml:space="preserve">
+    <value>Cancelled or sign-out failed</value>
+  </data>
+  <data name="SettingsDetailBackButton.Content" xml:space="preserve">
+    <value>Back</value>
+  </data>
+  <data name="SettingsDetail.DefaultTitle" xml:space="preserve">
+    <value>Details</value>
+  </data>
+  <data name="SettingsDetail.DefaultBody" xml:space="preserve">
+    <value>Details placeholder</value>
+  </data>
+  <data name="SettingsDetail.Agreement.Title" xml:space="preserve">
+    <value>User Agreement</value>
+  </data>
+  <data name="SettingsDetail.Agreement.Body" xml:space="preserve">
+    <value>[User Agreement]
+
+This is placeholder content for the user agreement.
+
+1. Please read and accept this agreement before use.
+2. Service terms may be updated later by the operator.
+3. Replace this placeholder with the official text before release.</value>
+  </data>
+  <data name="SettingsDetail.Privacy.Title" xml:space="preserve">
+    <value>Privacy Policy</value>
+  </data>
+  <data name="SettingsDetail.Privacy.Body" xml:space="preserve">
+    <value>[Privacy Policy]
+
+This is placeholder content for the privacy policy.
+
+1. We only process the minimum data required for the service.
+2. Data usage and retention periods will be added later.
+3. Replace this placeholder with the official text before release.</value>
+  </data>
+  <data name="SettingsDetail.About.Title" xml:space="preserve">
+    <value>About Us</value>
+  </data>
+  <data name="SettingsDetail.About.Body" xml:space="preserve">
+    <value>[About Us]
+
+This is placeholder content for the about page.
+
+The Mihomo VPN client is currently in a UI refactoring phase.
+More information will be added before the official release.</value>
+  </data>
+  <data name="AboutTitle.Text" xml:space="preserve">
+    <value>About</value>
+  </data>
+  <data name="HomeTitle.Text" xml:space="preserve">
+    <value>Home</value>
+  </data>
+  <data name="Auth.Login.EmptyResponse" xml:space="preserve">
+    <value>Sign-in failed: empty response</value>
+  </data>
+  <data name="Auth.Login.Failed" xml:space="preserve">
+    <value>Sign-in failed</value>
+  </data>
+  <data name="Auth.Logout.EmptyResponse" xml:space="preserve">
+    <value>Sign-out failed: empty response</value>
+  </data>
+  <data name="Auth.Logout.Failed" xml:space="preserve">
+    <value>Sign-out failed</value>
+  </data>
+  <data name="Auth.SessionInvalid" xml:space="preserve">
+    <value>Your session has expired. Please sign in again.</value>
+  </data>
+  <data name="LoginContext.TerminalFailed" xml:space="preserve">
+    <value>Failed to get terminal code: code={0}, message={1}, app={2}, platform={3}, deviceCode={4}</value>
+  </data>
+  <data name="ACCDevice.Status.Selected" xml:space="preserve">
+    <value>Selected</value>
+  </data>
+  <data name="ACCDevice.Status.Failed" xml:space="preserve">
+    <value>Unavailable</value>
+  </data>
+  <data name="ACCDevice.Status.Switching" xml:space="preserve">
+    <value>Switching</value>
+  </data>
+  <data name="ACCDevice.Status.Default" xml:space="preserve">
+    <value>Default</value>
+  </data>
+  <data name="ACCDevice.Status.Available" xml:space="preserve">
+    <value>Available</value>
+  </data>
+  <data name="ACCDevice.Status.Pending" xml:space="preserve">
+    <value>Pending</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="App_Title_Main" xml:space="preserve">
+    <value>Mihomo VPN</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="App_Title_Login" xml:space="preserve">
+    <value>Mihomo VPN Login</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_ConnectionNavButton_Content" xml:space="preserve">
+    <value>Network</value>
+  </data>
+<data name="MainWindow_PasswordNavButton_Content" xml:space="preserve">
+    <value>Password</value>
+  </data>
+<data name="MainWindow_ContactNavButton_Content" xml:space="preserve">
+    <value>Contact</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_SettingsNavButton_Content" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_UserNameTextBlock_Text" xml:space="preserve">
+    <value>User</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_LogoutDialog_Cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_LogoutDialog_Confirm" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_LogoutDialog_Title" xml:space="preserve">
+    <value>Sign Out</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_LogoutDialog_Message" xml:space="preserve">
+    <value>Are you sure you want to sign out?</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_LogoutDialog_ErrorTitle" xml:space="preserve">
+    <value>Sign-out Failed</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_LogoutDialog_ErrorFallback" xml:space="preserve">
+    <value>Sign-out failed. Please try again.</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_LogoutDialog_SessionInvalidTitle" xml:space="preserve">
+    <value>Session Expired</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_LogoutDialog_SessionInvalidMessage" xml:space="preserve">
+    <value>Your session has expired. Please sign in again.</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_LogoutDialog_CleanupWarning" xml:space="preserve">
+    <value>Signed out, but backend cleanup did not complete successfully: {0}</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_Service_WaitingHostApi" xml:space="preserve">
+    <value>Waiting for service startup...</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_Service_SyncingState" xml:space="preserve">
+    <value>Service started. Syncing status...</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_Service_HostNoStatus" xml:space="preserve">
+    <value>Host returned no status.</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_Service_HostStartFailed" xml:space="preserve">
+    <value>Service startup failed. Please try again later.</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_Service_Starting" xml:space="preserve">
+    <value>Starting service...</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_Service_Initializing" xml:space="preserve">
+    <value>Service initializing: {0}</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_Service_InitializingWaitMqtt" xml:space="preserve">
+    <value>Service initializing: {0}, waiting for MQTT</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_Service_Ready" xml:space="preserve">
+    <value>Service ready</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_Status_SecretSource" xml:space="preserve">
+    <value>Secret source: {0}</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_Status_HostReachable" xml:space="preserve">
+    <value>Host reachable: {0}</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_Status_HostUnreachable" xml:space="preserve">
+    <value>Host unavailable</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_Status_HostReachableFailed" xml:space="preserve">
+    <value>Host connectivity failed: {0}</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Login_UsernameLabel_Text" xml:space="preserve">
+    <value>Username</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Login_UsernameBox_PlaceholderText" xml:space="preserve">
+    <value>Enter username</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Login_PasswordLabel_Text" xml:space="preserve">
+    <value>Password</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Login_PasswordBox_PlaceholderText" xml:space="preserve">
+    <value>Enter password</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Login_RememberPasswordCheckBox_Content" xml:space="preserve">
+    <value>Remember password</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Login_SubmitButton_Content" xml:space="preserve">
+    <value>Sign In</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Login_Error_HostNotReady" xml:space="preserve">
+    <value>The service is not ready yet. Please try again later.</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Login_Error_EmptyCredentials" xml:space="preserve">
+    <value>Username and password are required.</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Login_Success" xml:space="preserve">
+    <value>Sign-in successful</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Password_Title_Text" xml:space="preserve">
+    <value>Password Management</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Password_OldPasswordBox_PlaceholderText" xml:space="preserve">
+    <value>Enter current password</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Password_NewPasswordBox_PlaceholderText" xml:space="preserve">
+    <value>Enter new password</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Password_ConfirmPasswordBox_PlaceholderText" xml:space="preserve">
+    <value>Confirm new password</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Password_SubmitButton_Content" xml:space="preserve">
+    <value>Submit</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Password_Error_IncompleteFields" xml:space="preserve">
+    <value>Please complete all password fields.</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Password_Error_NewPasswordMismatch" xml:space="preserve">
+    <value>The new passwords do not match.</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Password_Success" xml:space="preserve">
+    <value>Password changed successfully. We recommend signing in again.</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Password_ChangeSucceededLoginRequired" xml:space="preserve">
+    <value>Password changed. Please sign in again with your new password.</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Password_Error_ChangeFailed" xml:space="preserve">
+    <value>Password change failed</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Connection_ServerList_Back" xml:space="preserve">
+    <value>Back</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Connection_ServerList_Title_Text" xml:space="preserve">
+    <value>Server List</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Connection_Error_ActionFailed" xml:space="preserve">
+    <value>Connection action failed</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Connection_Action_Connecting" xml:space="preserve">
+    <value>Connecting...</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Connection_Action_Disconnecting" xml:space="preserve">
+    <value>Disconnecting...</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Connection_Action_Disconnect" xml:space="preserve">
+    <value>Disconnect</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Connection_Action_Connect" xml:space="preserve">
+    <value>Connect</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Connection_ACCDevice_Empty" xml:space="preserve">
+    <value>--</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Contact_Title_Text" xml:space="preserve">
+    <value>Contact Us</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Contact_PhoneLabel_Text" xml:space="preserve">
+    <value>Phone</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Contact_EmailLabel_Text" xml:space="preserve">
+    <value>Email</value>
+  </data>
+<data name="Settings_Title_Text" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Settings_NameLabel_Text" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Settings_LanguageLabel_Text" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Settings_LanguageSwitch_OnContent" xml:space="preserve">
+    <value>Chinese</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Settings_LanguageSwitch_OffContent" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Settings_VersionLabel_Text" xml:space="preserve">
+    <value>Version</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Settings_Version_Loading" xml:space="preserve">
+    <value>Loading</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Settings_Version_Failed" xml:space="preserve">
+    <value>Failed</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Settings_Version_RegistryFailed" xml:space="preserve">
+    <value>Install version not found: {0}</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Settings_AgreementText_Text" xml:space="preserve">
+    <value>User Agreement</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Settings_PrivacyText_Text" xml:space="preserve">
+    <value>Privacy Policy</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Settings_AboutText_Text" xml:space="preserve">
+    <value>About Us</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Settings_HostApiAddressBox_Header" xml:space="preserve">
+    <value>Host API Address</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Settings_HostSecretBox_Header" xml:space="preserve">
+    <value>host-api-secret</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Settings_Error_SecretEmpty" xml:space="preserve">
+    <value>Secret cannot be empty.</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Settings_Status_SecretSaved" xml:space="preserve">
+    <value>Secret saved successfully.</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Settings_Status_SecretReset" xml:space="preserve">
+    <value>Local secret has been reset.</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Settings_Status_RestartRequested" xml:space="preserve">
+    <value>Restart requested.</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Settings_Status_MainWindowMissing" xml:space="preserve">
+    <value>Main window is unavailable.</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Settings_Status_LogoutResult_Success" xml:space="preserve">
+    <value>Signed out</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Settings_Status_LogoutResult_Failed" xml:space="preserve">
+    <value>Cancelled or sign-out failed</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="SettingsDetail_BackButton_Content" xml:space="preserve">
+    <value>Back</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="SettingsDetail_DefaultTitle" xml:space="preserve">
+    <value>Details</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="SettingsDetail_DefaultBody" xml:space="preserve">
+    <value>Details placeholder</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="SettingsDetail_Agreement_Title" xml:space="preserve">
+    <value>User Agreement</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="SettingsDetail_Agreement_Body" xml:space="preserve">
+    <value>[User Agreement]
+
+This is placeholder content for the user agreement.
+
+1. Please read and accept this agreement before use.
+2. Service terms may be updated later by the operator.
+3. Replace this placeholder with the official text before release.</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="SettingsDetail_Privacy_Title" xml:space="preserve">
+    <value>Privacy Policy</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="SettingsDetail_Privacy_Body" xml:space="preserve">
+    <value>[Privacy Policy]
+
+This is placeholder content for the privacy policy.
+
+1. We only process the minimum data required for the service.
+2. Data usage and retention periods will be added later.
+3. Replace this placeholder with the official text before release.</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="SettingsDetail_About_Title" xml:space="preserve">
+    <value>About Us</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="SettingsDetail_About_Body" xml:space="preserve">
+    <value>[About Us]
+
+This is placeholder content for the about page.
+
+The Mihomo VPN client is currently in a UI refactoring phase.
+More information will be added before the official release.</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="About_Title_Text" xml:space="preserve">
+    <value>About</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Home_Title_Text" xml:space="preserve">
+    <value>Home</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Auth_Login_EmptyResponse" xml:space="preserve">
+    <value>Sign-in failed: empty response</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Auth_Login_Failed" xml:space="preserve">
+    <value>Sign-in failed</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Auth_Logout_EmptyResponse" xml:space="preserve">
+    <value>Sign-out failed: empty response</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Auth_Logout_Failed" xml:space="preserve">
+    <value>Sign-out failed</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Auth_SessionInvalid" xml:space="preserve">
+    <value>Your session has expired. Please sign in again.</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="LoginContext_TerminalFailed" xml:space="preserve">
+    <value>Failed to get terminal code: code={0}, message={1}, app={2}, platform={3}, deviceCode={4}</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="ACCDevice_Status_Selected" xml:space="preserve">
+    <value>Selected</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="ACCDevice_Status_Failed" xml:space="preserve">
+    <value>Unavailable</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="ACCDevice_Status_Switching" xml:space="preserve">
+    <value>Switching</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="ACCDevice_Status_Default" xml:space="preserve">
+    <value>Default</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="ACCDevice_Status_Available" xml:space="preserve">
+    <value>Available</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="ACCDevice_Status_Pending" xml:space="preserve">
+    <value>Pending</value>
+  </data>
+</root>

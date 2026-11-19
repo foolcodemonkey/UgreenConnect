@@ -1,0 +1,16 @@
+{
+  "requestMode": "local_shared_replace",
+  "remoteBaseUrl": "http://app.v4.oceanbluecloud.com",
+  "localBaseUrl": "http://127.0.0.1:19090",
+  "hostApiSecret": "dev-host-secret",
+  "localExactPaths": [
+    "/health"
+  ],
+  "localPrefixPaths": [
+    "/api/host/",
+    "/api/ctrl/",
+    "/api/msg/",
+    "/host/",
+    "/runtime/"
+  ]
+}

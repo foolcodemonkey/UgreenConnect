@@ -1,0 +1,32 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+tun:
+  enable: false
+dns:
+  enable: true
+  ipv6: false
+  listen: 127.0.0.1:1053
+  # Keep idle profile aligned with runtime profile to avoid QQ/Weixin fake-ip UDP anomalies.
+  enhanced-mode: redir-host
+  nameserver:
+    - 223.5.5.5
+  fallback:
+    - 119.29.29.29
+  fallback-filter:
+    geoip: false
+proxies:
+proxy-groups:
+  - name: PROXY
+    type: select
+    proxies:
+      - DIRECT
+rules:
+  - DOMAIN,app.v4.oceanbluecloud.com,DIRECT
+  - DOMAIN,ctrl.v4.oceanbluecloud.com,DIRECT
+  - DOMAIN,bss.v4.oceanbluecloud.com,DIRECT
+  # Stub fallback: no GLX outbound available in this static config.
+  # MATCH,REJECT is preferred over MATCH,DIRECT in strict raw-ip mode
+  # because the embedded DIRECT leaf has no RawIPWriter and silently drops.
+  - MATCH,REJECT

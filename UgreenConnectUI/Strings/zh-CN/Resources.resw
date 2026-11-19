@@ -1,0 +1,760 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, ...</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, ...</value>
+  </resheader>
+  <data name="App.Title.Main" xml:space="preserve">
+    <value>Mihomo VPN</value>
+  </data>
+  <data name="App.Title.Login" xml:space="preserve">
+    <value>Mihomo VPN 登录</value>
+  </data>
+  <data name="MainWindowConnectionNavButton.Content" xml:space="preserve">
+    <value>网络连接</value>
+  </data>
+  <data name="MainWindowPasswordNavButton.Content" xml:space="preserve">
+    <value>密码管理</value>
+  </data>
+  <data name="MainWindowContactNavButton.Content" xml:space="preserve">
+    <value>联系我们</value>
+  </data>
+  <data name="MainWindowSettingsNavButton.Content" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="MainWindowUserNameTextBlock.Text" xml:space="preserve">
+    <value>用户</value>
+  </data>
+  <data name="MainWindow.LogoutDialog.Cancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="MainWindow.LogoutDialog.Confirm" xml:space="preserve">
+    <value>确定</value>
+  </data>
+  <data name="MainWindow.LogoutDialog.Title" xml:space="preserve">
+    <value>退出登录</value>
+  </data>
+  <data name="MainWindow.LogoutDialog.Message" xml:space="preserve">
+    <value>您确定退出登录吗？</value>
+  </data>
+  <data name="MainWindow.LogoutDialog.ErrorTitle" xml:space="preserve">
+    <value>退出失败</value>
+  </data>
+  <data name="MainWindow.LogoutDialog.ErrorFallback" xml:space="preserve">
+    <value>退出登录失败，请重试。</value>
+  </data>
+  <data name="MainWindow.LogoutDialog.SessionInvalidTitle" xml:space="preserve">
+    <value>登录失效</value>
+  </data>
+  <data name="MainWindow.LogoutDialog.SessionInvalidMessage" xml:space="preserve">
+    <value>登录失效，请重新登录。</value>
+  </data>
+  <data name="MainWindow.LogoutDialog.CleanupWarning" xml:space="preserve">
+    <value>已退出登录，但后台清理未完全成功：{0}</value>
+  </data>
+  <data name="MainWindow.Service.WaitingHostApi" xml:space="preserve">
+    <value>正在等待服务启动...</value>
+  </data>
+  <data name="MainWindow.Service.SyncingState" xml:space="preserve">
+    <value>服务已启动，正在同步状态...</value>
+  </data>
+  <data name="MainWindow.Service.HostNoStatus" xml:space="preserve">
+    <value>Host 未返回状态</value>
+  </data>
+  <data name="MainWindow.Service.HostStartFailed" xml:space="preserve">
+    <value>服务启动失败，请稍后重试</value>
+  </data>
+  <data name="MainWindow.Service.Starting" xml:space="preserve">
+    <value>正在启动服务...</value>
+  </data>
+  <data name="MainWindow.Service.Initializing" xml:space="preserve">
+    <value>服务初始化中：{0}</value>
+  </data>
+  <data name="MainWindow.Service.InitializingWaitMqtt" xml:space="preserve">
+    <value>服务初始化中：{0}，等待 MQTT</value>
+  </data>
+  <data name="MainWindow.Service.Ready" xml:space="preserve">
+    <value>服务已就绪</value>
+  </data>
+  <data name="MainWindow.Status.SecretSource" xml:space="preserve">
+    <value>Secret 来源: {0}</value>
+  </data>
+  <data name="MainWindow.Status.HostReachable" xml:space="preserve">
+    <value>Host 连通: {0}</value>
+  </data>
+  <data name="MainWindow.Status.HostUnreachable" xml:space="preserve">
+    <value>Host 无响应</value>
+  </data>
+  <data name="MainWindow.Status.HostReachableFailed" xml:space="preserve">
+    <value>Host 连通失败: {0}</value>
+  </data>
+  <data name="LoginUsernameLabel.Text" xml:space="preserve">
+    <value>账号</value>
+  </data>
+  <data name="LoginUsernameBox.PlaceholderText" xml:space="preserve">
+    <value>请输入账号</value>
+  </data>
+  <data name="LoginPasswordLabel.Text" xml:space="preserve">
+    <value>密码</value>
+  </data>
+  <data name="LoginPasswordBox.PlaceholderText" xml:space="preserve">
+    <value>请输入密码</value>
+  </data>
+  <data name="LoginRememberPasswordCheckBox.Content" xml:space="preserve">
+    <value>记住密码</value>
+  </data>
+  <data name="LoginSubmitButton.Content" xml:space="preserve">
+    <value>登 录</value>
+  </data>
+  <data name="Login.Error.HostNotReady" xml:space="preserve">
+    <value>服务尚未启动完成，请稍后重试</value>
+  </data>
+  <data name="Login.Error.EmptyCredentials" xml:space="preserve">
+    <value>用户名和密码不能为空</value>
+  </data>
+  <data name="Login.Success" xml:space="preserve">
+    <value>登录成功</value>
+  </data>
+  <data name="PasswordTitle.Text" xml:space="preserve">
+    <value>密码管理</value>
+  </data>
+  <data name="PasswordOldPasswordBox.PlaceholderText" xml:space="preserve">
+    <value>请输入原始密码</value>
+  </data>
+  <data name="PasswordNewPasswordBox.PlaceholderText" xml:space="preserve">
+    <value>请输入新密码</value>
+  </data>
+  <data name="PasswordConfirmPasswordBox.PlaceholderText" xml:space="preserve">
+    <value>请输入新密码</value>
+  </data>
+  <data name="PasswordSubmitButton.Content" xml:space="preserve">
+    <value>提交</value>
+  </data>
+  <data name="Password.Error.IncompleteFields" xml:space="preserve">
+    <value>请填写完整密码字段</value>
+  </data>
+  <data name="Password.Error.NewPasswordMismatch" xml:space="preserve">
+    <value>两次新密码不一致</value>
+  </data>
+  <data name="Password.Success" xml:space="preserve">
+    <value>密码修改成功，建议重新登录。</value>
+  </data>
+  <data name="Password.ChangeSucceededLoginRequired" xml:space="preserve">
+    <value>密码已修改，请使用新密码重新登录。</value>
+  </data>
+  <data name="Password.Error.ChangeFailed" xml:space="preserve">
+    <value>密码修改失败</value>
+  </data>
+  <data name="ConnectionServerListBackText.Text" xml:space="preserve">
+    <value>返回</value>
+  </data>
+  <data name="ConnectionServerListTitle.Text" xml:space="preserve">
+    <value>服务器列表</value>
+  </data>
+  <data name="Connection.Error.ActionFailed" xml:space="preserve">
+    <value>连接操作失败</value>
+  </data>
+  <data name="Connection.Action.Connecting" xml:space="preserve">
+    <value>正在连接...</value>
+  </data>
+  <data name="Connection.Action.Disconnecting" xml:space="preserve">
+    <value>正在断开...</value>
+  </data>
+  <data name="Connection.Action.Disconnect" xml:space="preserve">
+    <value>点击断开</value>
+  </data>
+  <data name="Connection.Action.Connect" xml:space="preserve">
+    <value>点击连接</value>
+  </data>
+  <data name="Connection.ACCDevice.Empty" xml:space="preserve">
+    <value>--</value>
+  </data>
+  <data name="ContactTitle.Text" xml:space="preserve">
+    <value>联系我们</value>
+  </data>
+  <data name="ContactPhoneLabel.Text" xml:space="preserve">
+    <value>电话</value>
+  </data>
+  <data name="ContactEmailLabel.Text" xml:space="preserve">
+    <value>邮件</value>
+  </data>
+  <data name="SettingsTitle.Text" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="SettingsNameLabel.Text" xml:space="preserve">
+    <value>名称</value>
+  </data>
+  <data name="SettingsLanguageLabel.Text" xml:space="preserve">
+    <value>语言</value>
+  </data>
+  <data name="SettingsLanguageSwitch.OnContent" xml:space="preserve">
+    <value>中文</value>
+  </data>
+  <data name="SettingsLanguageSwitch.OffContent" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="SettingsVersionLabel.Text" xml:space="preserve">
+    <value>版本</value>
+  </data>
+  <data name="Settings.Version.Loading" xml:space="preserve">
+    <value>加载中</value>
+  </data>
+  <data name="Settings.Version.Failed" xml:space="preserve">
+    <value>获取失败</value>
+  </data>
+  <data name="Settings.Version.RegistryFailed" xml:space="preserve">
+    <value>未找到安装版本: {0}</value>
+  </data>
+  <data name="SettingsAgreementText.Text" xml:space="preserve">
+    <value>用户协议</value>
+  </data>
+  <data name="SettingsPrivacyText.Text" xml:space="preserve">
+    <value>隐私声明</value>
+  </data>
+  <data name="SettingsAboutText.Text" xml:space="preserve">
+    <value>关于我们</value>
+  </data>
+  <data name="SettingsHostApiAddressBox.Header" xml:space="preserve">
+    <value>Host API 地址</value>
+  </data>
+  <data name="SettingsHostSecretBox.Header" xml:space="preserve">
+    <value>host-api-secret</value>
+  </data>
+  <data name="Settings.Error.SecretEmpty" xml:space="preserve">
+    <value>Secret 不能为空</value>
+  </data>
+  <data name="Settings.Status.SecretSaved" xml:space="preserve">
+    <value>Secret 保存成功</value>
+  </data>
+  <data name="Settings.Status.SecretReset" xml:space="preserve">
+    <value>本地 Secret 已重置</value>
+  </data>
+  <data name="Settings.Status.RestartRequested" xml:space="preserve">
+    <value>已请求重启</value>
+  </data>
+  <data name="Settings.Status.MainWindowMissing" xml:space="preserve">
+    <value>无法获取主窗口</value>
+  </data>
+  <data name="Settings.Status.LogoutResult.Success" xml:space="preserve">
+    <value>已退出登录</value>
+  </data>
+  <data name="Settings.Status.LogoutResult.Failed" xml:space="preserve">
+    <value>已取消或退出失败</value>
+  </data>
+  <data name="SettingsDetailBackButton.Content" xml:space="preserve">
+    <value>返回</value>
+  </data>
+  <data name="SettingsDetail.DefaultTitle" xml:space="preserve">
+    <value>详情</value>
+  </data>
+  <data name="SettingsDetail.DefaultBody" xml:space="preserve">
+    <value>详情内容占位</value>
+  </data>
+  <data name="SettingsDetail.Agreement.Title" xml:space="preserve">
+    <value>用户协议</value>
+  </data>
+  <data name="SettingsDetail.Agreement.Body" xml:space="preserve">
+    <value>【用户协议】
+
+这里是用户协议占位内容。
+
+1. 使用前请阅读并同意本协议。
+2. 服务条款后续可由运营方更新。
+3. 实际内容上线前替换为正式文本。</value>
+  </data>
+  <data name="SettingsDetail.Privacy.Title" xml:space="preserve">
+    <value>隐私声明</value>
+  </data>
+  <data name="SettingsDetail.Privacy.Body" xml:space="preserve">
+    <value>【隐私声明】
+
+这里是隐私声明占位内容。
+
+1. 我们仅处理服务所需最小数据。
+2. 数据用途和保留周期后续补充。
+3. 实际内容上线前替换为正式文本。</value>
+  </data>
+  <data name="SettingsDetail.About.Title" xml:space="preserve">
+    <value>关于我们</value>
+  </data>
+  <data name="SettingsDetail.About.Body" xml:space="preserve">
+    <value>【关于我们】
+
+这里是关于我们占位内容。
+
+Mihomo VPN 客户端当前为 UI 重构阶段版本。
+更多信息将在正式发布前补齐。</value>
+  </data>
+  <data name="AboutTitle.Text" xml:space="preserve">
+    <value>关于</value>
+  </data>
+  <data name="HomeTitle.Text" xml:space="preserve">
+    <value>首页</value>
+  </data>
+  <data name="Auth.Login.EmptyResponse" xml:space="preserve">
+    <value>登录失败：空响应</value>
+  </data>
+  <data name="Auth.Login.Failed" xml:space="preserve">
+    <value>登录失败</value>
+  </data>
+  <data name="Auth.Logout.EmptyResponse" xml:space="preserve">
+    <value>退出失败：空响应</value>
+  </data>
+  <data name="Auth.Logout.Failed" xml:space="preserve">
+    <value>退出失败</value>
+  </data>
+  <data name="Auth.SessionInvalid" xml:space="preserve">
+    <value>登录失效，请重新登录</value>
+  </data>
+  <data name="LoginContext.TerminalFailed" xml:space="preserve">
+    <value>终端码获取失败: code={0}, message={1}, app={2}, platform={3}, deviceCode={4}</value>
+  </data>
+  <data name="ACCDevice.Status.Selected" xml:space="preserve">
+    <value>已选中</value>
+  </data>
+  <data name="ACCDevice.Status.Failed" xml:space="preserve">
+    <value>不可用</value>
+  </data>
+  <data name="ACCDevice.Status.Switching" xml:space="preserve">
+    <value>切换中</value>
+  </data>
+  <data name="ACCDevice.Status.Default" xml:space="preserve">
+    <value>默认</value>
+  </data>
+  <data name="ACCDevice.Status.Available" xml:space="preserve">
+    <value>可用</value>
+  </data>
+  <data name="ACCDevice.Status.Pending" xml:space="preserve">
+    <value>准备中</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="App_Title_Main" xml:space="preserve">
+    <value>Mihomo VPN</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="App_Title_Login" xml:space="preserve">
+    <value>Mihomo VPN 登录</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_ConnectionNavButton_Content" xml:space="preserve">
+    <value>网络连接</value>
+  </data>
+<data name="MainWindow_PasswordNavButton_Content" xml:space="preserve">
+    <value>密码管理</value>
+  </data>
+<data name="MainWindow_ContactNavButton_Content" xml:space="preserve">
+    <value>联系我们</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_SettingsNavButton_Content" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_UserNameTextBlock_Text" xml:space="preserve">
+    <value>用户</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_LogoutDialog_Cancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_LogoutDialog_Confirm" xml:space="preserve">
+    <value>确定</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_LogoutDialog_Title" xml:space="preserve">
+    <value>退出登录</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_LogoutDialog_Message" xml:space="preserve">
+    <value>您确定退出登录吗？</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_LogoutDialog_ErrorTitle" xml:space="preserve">
+    <value>退出失败</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_LogoutDialog_ErrorFallback" xml:space="preserve">
+    <value>退出登录失败，请重试。</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_LogoutDialog_SessionInvalidTitle" xml:space="preserve">
+    <value>登录失效</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_LogoutDialog_SessionInvalidMessage" xml:space="preserve">
+    <value>登录失效，请重新登录。</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_LogoutDialog_CleanupWarning" xml:space="preserve">
+    <value>已退出登录，但后台清理未完全成功：{0}</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_Service_WaitingHostApi" xml:space="preserve">
+    <value>正在等待服务启动...</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_Service_SyncingState" xml:space="preserve">
+    <value>服务已启动，正在同步状态...</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_Service_HostNoStatus" xml:space="preserve">
+    <value>Host 未返回状态</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_Service_HostStartFailed" xml:space="preserve">
+    <value>服务启动失败，请稍后重试</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_Service_Starting" xml:space="preserve">
+    <value>正在启动服务...</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_Service_Initializing" xml:space="preserve">
+    <value>服务初始化中：{0}</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_Service_InitializingWaitMqtt" xml:space="preserve">
+    <value>服务初始化中：{0}，等待 MQTT</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_Service_Ready" xml:space="preserve">
+    <value>服务已就绪</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_Status_SecretSource" xml:space="preserve">
+    <value>Secret 来源: {0}</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_Status_HostReachable" xml:space="preserve">
+    <value>Host 连通: {0}</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_Status_HostUnreachable" xml:space="preserve">
+    <value>Host 无响应</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="MainWindow_Status_HostReachableFailed" xml:space="preserve">
+    <value>Host 连通失败: {0}</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Login_UsernameLabel_Text" xml:space="preserve">
+    <value>账号</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Login_UsernameBox_PlaceholderText" xml:space="preserve">
+    <value>请输入账号</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Login_PasswordLabel_Text" xml:space="preserve">
+    <value>密码</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Login_PasswordBox_PlaceholderText" xml:space="preserve">
+    <value>请输入密码</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Login_RememberPasswordCheckBox_Content" xml:space="preserve">
+    <value>记住密码</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Login_SubmitButton_Content" xml:space="preserve">
+    <value>登 录</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Login_Error_HostNotReady" xml:space="preserve">
+    <value>服务尚未启动完成，请稍后重试</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Login_Error_EmptyCredentials" xml:space="preserve">
+    <value>用户名和密码不能为空</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Login_Success" xml:space="preserve">
+    <value>登录成功</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Password_Title_Text" xml:space="preserve">
+    <value>密码管理</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Password_OldPasswordBox_PlaceholderText" xml:space="preserve">
+    <value>请输入原始密码</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Password_NewPasswordBox_PlaceholderText" xml:space="preserve">
+    <value>请输入新密码</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Password_ConfirmPasswordBox_PlaceholderText" xml:space="preserve">
+    <value>请输入新密码</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Password_SubmitButton_Content" xml:space="preserve">
+    <value>提交</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Password_Error_IncompleteFields" xml:space="preserve">
+    <value>请填写完整密码字段</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Password_Error_NewPasswordMismatch" xml:space="preserve">
+    <value>两次新密码不一致</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Password_Success" xml:space="preserve">
+    <value>密码修改成功，建议重新登录。</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Password_ChangeSucceededLoginRequired" xml:space="preserve">
+    <value>密码已修改，请使用新密码重新登录。</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Password_Error_ChangeFailed" xml:space="preserve">
+    <value>密码修改失败</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Connection_ServerList_Back" xml:space="preserve">
+    <value>返回</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Connection_ServerList_Title_Text" xml:space="preserve">
+    <value>服务器列表</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Connection_Error_ActionFailed" xml:space="preserve">
+    <value>连接操作失败</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Connection_Action_Connecting" xml:space="preserve">
+    <value>正在连接...</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Connection_Action_Disconnecting" xml:space="preserve">
+    <value>正在断开...</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Connection_Action_Disconnect" xml:space="preserve">
+    <value>点击断开</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Connection_Action_Connect" xml:space="preserve">
+    <value>点击连接</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Connection_ACCDevice_Empty" xml:space="preserve">
+    <value>--</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Contact_Title_Text" xml:space="preserve">
+    <value>联系我们</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Contact_PhoneLabel_Text" xml:space="preserve">
+    <value>电话</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Contact_EmailLabel_Text" xml:space="preserve">
+    <value>邮件</value>
+  </data>
+<data name="Settings_Title_Text" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Settings_NameLabel_Text" xml:space="preserve">
+    <value>名称</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Settings_LanguageLabel_Text" xml:space="preserve">
+    <value>语言</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Settings_LanguageSwitch_OnContent" xml:space="preserve">
+    <value>中文</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Settings_LanguageSwitch_OffContent" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Settings_VersionLabel_Text" xml:space="preserve">
+    <value>版本</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Settings_Version_Loading" xml:space="preserve">
+    <value>加载中</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Settings_Version_Failed" xml:space="preserve">
+    <value>获取失败</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Settings_Version_RegistryFailed" xml:space="preserve">
+    <value>未找到安装版本: {0}</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Settings_AgreementText_Text" xml:space="preserve">
+    <value>用户协议</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Settings_PrivacyText_Text" xml:space="preserve">
+    <value>隐私声明</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Settings_AboutText_Text" xml:space="preserve">
+    <value>关于我们</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Settings_HostApiAddressBox_Header" xml:space="preserve">
+    <value>Host API 地址</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Settings_HostSecretBox_Header" xml:space="preserve">
+    <value>host-api-secret</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Settings_Error_SecretEmpty" xml:space="preserve">
+    <value>Secret 不能为空</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Settings_Status_SecretSaved" xml:space="preserve">
+    <value>Secret 保存成功</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Settings_Status_SecretReset" xml:space="preserve">
+    <value>本地 Secret 已重置</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Settings_Status_RestartRequested" xml:space="preserve">
+    <value>已请求重启</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Settings_Status_MainWindowMissing" xml:space="preserve">
+    <value>无法获取主窗口</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Settings_Status_LogoutResult_Success" xml:space="preserve">
+    <value>已退出登录</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Settings_Status_LogoutResult_Failed" xml:space="preserve">
+    <value>已取消或退出失败</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="SettingsDetail_BackButton_Content" xml:space="preserve">
+    <value>返回</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="SettingsDetail_DefaultTitle" xml:space="preserve">
+    <value>详情</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="SettingsDetail_DefaultBody" xml:space="preserve">
+    <value>详情内容占位</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="SettingsDetail_Agreement_Title" xml:space="preserve">
+    <value>用户协议</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="SettingsDetail_Agreement_Body" xml:space="preserve">
+    <value>【用户协议】
+
+这里是用户协议占位内容。
+
+1. 使用前请阅读并同意本协议。
+2. 服务条款后续可由运营方更新。
+3. 实际内容上线前替换为正式文本。</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="SettingsDetail_Privacy_Title" xml:space="preserve">
+    <value>隐私声明</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="SettingsDetail_Privacy_Body" xml:space="preserve">
+    <value>【隐私声明】
+
+这里是隐私声明占位内容。
+
+1. 我们仅处理服务所需最小数据。
+2. 数据用途和保留周期后续补充。
+3. 实际内容上线前替换为正式文本。</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="SettingsDetail_About_Title" xml:space="preserve">
+    <value>关于我们</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="SettingsDetail_About_Body" xml:space="preserve">
+    <value>【关于我们】
+
+这里是关于我们占位内容。
+
+Mihomo VPN 客户端当前为 UI 重构阶段版本。
+更多信息将在正式发布前补齐。</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="About_Title_Text" xml:space="preserve">
+    <value>关于</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Home_Title_Text" xml:space="preserve">
+    <value>首页</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Auth_Login_EmptyResponse" xml:space="preserve">
+    <value>登录失败：空响应</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Auth_Login_Failed" xml:space="preserve">
+    <value>登录失败</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Auth_Logout_EmptyResponse" xml:space="preserve">
+    <value>退出失败：空响应</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Auth_Logout_Failed" xml:space="preserve">
+    <value>退出失败</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="Auth_SessionInvalid" xml:space="preserve">
+    <value>登录失效，请重新登录</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="LoginContext_TerminalFailed" xml:space="preserve">
+    <value>终端码获取失败: code={0}, message={1}, app={2}, platform={3}, deviceCode={4}</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="ACCDevice_Status_Selected" xml:space="preserve">
+    <value>已选中</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="ACCDevice_Status_Failed" xml:space="preserve">
+    <value>不可用</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="ACCDevice_Status_Switching" xml:space="preserve">
+    <value>切换中</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="ACCDevice_Status_Default" xml:space="preserve">
+    <value>默认</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="ACCDevice_Status_Available" xml:space="preserve">
+    <value>可用</value>
+  </data>
+  <!-- Code lookup alias for ResourceLoader -->
+<data name="ACCDevice_Status_Pending" xml:space="preserve">
+    <value>准备中</value>
+  </data>
+</root>

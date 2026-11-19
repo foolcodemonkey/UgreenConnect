@@ -1,0 +1,16 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="100" cy="100" r="70" stroke="url(#track)" stroke-width="16"/>
+  <circle cx="100" cy="100" r="70" stroke="url(#active)" stroke-width="16" stroke-linecap="round"
+          transform="rotate(-90 100 100)" stroke-dasharray="150 290"/>
+
+  <defs>
+    <linearGradient id="track" x1="100" y1="22" x2="100" y2="178" gradientUnits="userSpaceOnUse">
+      <stop stop-color="white" stop-opacity="0.92"/>
+      <stop offset="1" stop-color="white" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="active" x1="30" y1="100" x2="170" y2="100" gradientUnits="userSpaceOnUse">
+      <stop stop-color="white" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="white"/>
+    </linearGradient>
+  </defs>
+</svg>

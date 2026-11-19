@@ -1,0 +1,12 @@
+{
+  "coreBin": "__APP_FILES_DIR__/ugreenconnect/bin/UgreenConnectCore",
+  "homeDir": "__APP_FILES_DIR__/ugreenconnect/runtime",
+  "runtimeDir": "__APP_FILES_DIR__/ugreenconnect/runtime",
+  "logDir": "__APP_FILES_DIR__/ugreenconnect/runtime/logs",
+  "configPath": "__APP_FILES_DIR__/ugreenconnect/runtime/config.yaml",
+  "hostApiSecret": "",
+  "businessApiBaseUrl": "http://app.v4.oceanbluecloud.com",
+  "ctrlApiBaseUrl": "http://ctrl.v4.oceanbluecloud.com",
+  "controllerType": "unix",
+  "controller": "__APP_FILES_DIR__/ugreenconnect/runtime/mihomo-controller.sock"
+}

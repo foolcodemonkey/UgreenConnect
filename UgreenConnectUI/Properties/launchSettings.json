@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "UgreenConnect (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "UgreenConnect (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
