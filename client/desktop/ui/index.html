@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UGREEN CONNECT — 合规跨境组网客户端</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="login-view" class="view center-view">
+    <div class="card login-card">
+      <div class="brand">
+        <div class="logo-dot"></div>
+        <div>
+          <h1>UGREEN CONNECT</h1>
+          <p class="subtitle">跨境电商合规组网与多店铺防关联客户端</p>
+        </div>
+      </div>
+
+      <form id="login-form">
+        <label>
+          <span>控制中心地址 (HTTPS)</span>
+          <input id="control-url" type="url" placeholder="https://cp.example.com" required />
+        </label>
+        <label>
+          <span>员工账号</span>
+          <input id="username" type="text" placeholder="输入用户名" autocomplete="username" required />
+        </label>
+        <label>
+          <span>登录密码</span>
+          <input id="password" type="password" placeholder="输入密码（绝不本地明文保存）" autocomplete="current-password" required />
+        </label>
+        <button id="login-btn" type="submit" class="btn primary full">安全登录</button>
+        <div id="login-error" class="error-text"></div>
+      </form>
+    </div>
+  </div>
+
+  <div id="main-view" class="view hidden">
+    <header class="topbar">
+      <div class="topbar-left">
+        <div class="logo-dot small"></div>
+        <strong>UGREEN CONNECT</strong>
+        <span id="badge-killswitch" class="pill pill-safe">Kill Switch 防泄漏已启用</span>
+      </div>
+      <div class="topbar-right">
+        <span id="user-display" class="muted"></span>
+        <button id="logout-btn" class="btn ghost">退出登录</button>
+      </div>
+    </header>
+
+    <div id="alert-banner" class="alert-banner hidden"></div>
+
+    <main class="grid">
+      <section class="card">
+        <div class="section-head">
+          <h2>已授权店铺出口</h2>
+          <button id="refresh-exits-btn" class="btn ghost small">刷新</button>
+        </div>
+        <div id="exit-list" class="exit-list"></div>
+      </section>
+
+      <section class="stack">
+        <div class="card connect-card">
+          <div class="connect-status">
+            <span id="conn-dot" class="status-dot offline"></span>
+            <div>
+              <div id="conn-title" class="conn-title">未连接</div>
+              <div id="conn-sub" class="muted">请选择左侧店铺出口后点击连接</div>
+            </div>
+          </div>
+          <button id="connect-btn" class="btn primary large" disabled>连接所选出口</button>
+        </div>
+
+        <div class="card">
+          <div class="section-head">
+            <h2>三段链路诊断</h2>
+            <button id="diag-btn" class="btn ghost small">立即诊断</button>
+          </div>
+          <div id="diag-hops" class="diag-hops">
+            <div class="hop" id="hop-local">
+              <div class="hop-title">1. 本机网络 -> 控制中心</div>
+              <div class="hop-detail muted">待检测</div>
+            </div>
+            <div class="hop" id="hop-nc">
+              <div class="hop-title">2. 国内入口 NC</div>
+              <div class="hop-detail muted">待检测</div>
+            </div>
+            <div class="hop" id="hop-exit">
+              <div class="hop-title">3. 海外出口</div>
+              <div class="hop-detail muted">待检测</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card log-card">
+          <div class="section-head">
+            <h2>运行日志</h2>
+            <span id="policy-badge" class="muted">策略版本: -</span>
+          </div>
+          <pre id="log-box" class="log-box"></pre>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

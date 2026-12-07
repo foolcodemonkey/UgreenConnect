@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-    <item
-        android:drawable="@mipmap/icon_app_spalsh_bg" />
-
-    <item
-        android:gravity="center"
-        android:drawable="@mipmap/icon_app_logo_bg" />
-</layer-list>

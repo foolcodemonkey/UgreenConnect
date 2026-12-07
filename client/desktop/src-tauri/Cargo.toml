@@ -1,0 +1,25 @@
+[package]
+name = "ugreen-connect-desktop"
+version = "0.2.0"
+description = "UGREEN CONNECT compliant cross-border e-commerce desktop client"
+edition = "2021"
+
+[lib]
+name = "ugreen_connect_desktop_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[[bin]]
+name = "ugreen-connect-desktop"
+path = "src/main.rs"
+
+[[bin]]
+name = "ugreen-daemon"
+path = "src/bin/ugreen_daemon.rs"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

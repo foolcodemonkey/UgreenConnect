@@ -1,75 +1,30 @@
-# binaries
+# Build outputs & installers
+dist/
+**/target/
+**/node_modules/
 *.exe
 *.dll
-*.so
-*.dylib
-*.pdb
-*.lib
-*.a
-*.o
-*.obj
-*.ilk
-*.exp
-*.test
 
-# data and local runtime files
+# Archived legacy workspace
+src.7z/
+
+# Runtime state, databases & logs
 *.db
-*.metadb
-*.mmdb
-*.dat
+*.db-shm
+*.db-wal
 *.log
-*.tmp
-account.json
-account.json.tmp
-ugreen-account
+logs/
+runtime/
+state.json
 
-# compiled programs checked into the tree by accident
-/UgreenConnectCore/mihomo
-/UgreenConnectHost/mihomo-host.test
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
 
-# build output and dependencies
-[Bb]in/
-[Oo]bj/
-output/
-dist/
-target/
-node_modules/
-.gradle/
-build/
-.cxx/
-.externalNativeBuild/
-captures/
-src-tauri/gen/
-vendor/
-*.out
-.gocache/
-.gocache_local/
-.gotmp/
-.gomodcache/
-
-# android packages and machine-local config
-local.properties
-*.apk
-*.aab
-*.ap_
-*.dex
-
-# editor and OS files
-.idea/
-.vs/
-.vscode/
-*.user
-*.suo
+# OS & IDE
 .DS_Store
 Thumbs.db
-*.swp
-*~
-
-# generated directory listing and icon drafts
-tree.txt
-*.bak
-*.bak-*
-UgreenConnectUI/Assets/AppIcon.opt.*
-UgreenConnectUI/Assets/AppIcon.v*.*
-UgreenConnectUI/Assets/AppIcon.whitebg.*
-UgreenConnectUI/Assets/AppIcon.generated.*
+.vscode/
+.idea/
